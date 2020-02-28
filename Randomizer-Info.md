@@ -12,6 +12,9 @@ Due to the nature of how receiving this item in the base game works this has bee
 ### Giltoriyo's Item
 Due to the nature of how receiving this item in the base game works this has been changed so that the funeral event is triggered after you have defeated 6 Guardians. He will still also give you the item that Alsedana would have given you if you never collected it.
 
+### Fobos' Second Item
+In the base game Fobos would take a Crystal Skull from you and after some time give you Skull, in the randomizer if you have a Crystal Skull he will just give you the item immediately.
+
 ### Freya's Item
 She will give her item whether you speak to her in Endless Corridor or in Annwfn after she moves there.
 
