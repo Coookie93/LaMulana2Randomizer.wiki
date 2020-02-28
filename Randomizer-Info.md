@@ -15,6 +15,9 @@ Due to the nature of how receiving this item in the base game works this has bee
 ### Freya's Item
 She will give her item whether you speak to her in Endless Corridor or in Annwfn after she moves there.
 
+### Brokkr and Eitri
+To trigger the dialogue so the Ship folds up and the block is spawned in Gate of the Dead the tablet in Kujata's Ankh room needs to be scanned
+
 ### Whip/Shield Upgrades
 If you get a later upgrade before finding an earlier version then the earlier versions will not appear, this means a chest that would have contained it will be open, a mural will say you have obtained it already and shop will just say sold out.
 
