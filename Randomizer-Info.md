@@ -1,1 +1,25 @@
 Just some general things to know.
+
+### Nebur
+If you talk to Nebur at the beginning of the game she has an item for you, currently she will disappear if you enter the ruins which causes the item to be miss-able, so at the moment please talk to her to avoid softlocks until a fix for her leaving is implemented.
+
+### Hiner's Shop 
+This shop opens after you enter Eg-Lana, also only the first two slots in this shop are randomized, currently the third and forth slots will always contain a map due to issues.
+
+### Mulbruk's Item
+Due to the nature of how receiving this item in the base game works this has been changed so that she gives you the item after you have defeated 4 Guardians.
+
+### Giltoriyo's Item
+Due to the nature of how receiving this item in the base game works this has been changed so that the funeral event is triggered after you have defeated 6 Guardians. He will still also give you the item that Alsedana would have given you if you never collected it.
+
+### Freya's Item
+She will give her item whether you speak to her in Endless Corridor or in Annwfn after she moves there.
+
+### Sub-Weapon Usage
+Sub-Weapons will only be in logic to be used if you can purchase the ammo for them
+
+### Ankh Jewel Usage
+There is logic in place so that you can theoretically use an Ankh Jewel whenever, though currently there maybe some edge cases that can cause a softlock if this occurs please create an issue [here](https://github.com/Coookie93/LaMulana2Randomizer/issues).
+
+### Can I enter this field or go there?
+If you are playing with randomized Holy Grail and currently don't have the Holy Grail some transitions between fields or movement within a fields can be considered to be one-way without certain items, so be cautious in these occurrences. Annwfn to Immortal Battlefield via the drop, moving past the main entrance to area in Icefire Treetop, entering the Corridor of Blood, dropping down from the top part of Dark Star Lords Mausoleum. For these situations there is logic in place so that you are never expected to go there unless you can get back.
