@@ -27,6 +27,9 @@ If you get a later upgrade before finding an earlier version then the earlier ve
 ### Claydoll Suit
 If something requires entering lava just having the Claydoll Suit is enough to enter that lava, the suit is also a substitute for Anchor if anything requires it and finally the Beam attack can be in logic for breaking stuff if needed.
 
+### Bronze Mirror
+Bronze Mirror isn't needed for any logic, to tell if you can get to Ajisukitakahikone's room the in-game seconds count needs to anywhere from 1 to 15.
+
 ### Sub-Weapon Usage
 Sub-Weapons will only be in logic to be used if you can purchase the ammo for them.
 
