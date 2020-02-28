@@ -15,6 +15,9 @@ Due to the nature of how receiving this item in the base game works this has bee
 ### Freya's Item
 She will give her item whether you speak to her in Endless Corridor or in Annwfn after she moves there.
 
+### Claydoll Suit
+If something requires entering lava just having the Claydoll Suit is enough to enter that lava, the suit is also a substitute for Anchor if anything requires it and finally the Beam attack can be in logic for breaking stuff if needed.
+
 ### Sub-Weapon Usage
 Sub-Weapons will only be in logic to be used if you can purchase the ammo for them
 
