@@ -1,0 +1,1 @@
+All the money pots and their values, also room guarder money drops.
