@@ -25,7 +25,7 @@ To trigger the dialogue so the Ship folds up and the block is spawned in Gate of
 If you get a later upgrade before finding an earlier version then the earlier versions will not appear, this means a chest that would have contained it will be open, a mural will say you have obtained it already and shop will just say sold out.
 
 ### Claydoll Suit
-If something requires entering lava just having the Claydoll Suit is enough to enter that lava, the suit is also a substitute for Anchor if anything requires it and finally the Beam attack can be in logic for breaking stuff if needed.
+If something requires entering lava just having the Claydoll Suit is enough to enter that lava, the suit is also a substitute for Anchor if anything requires it, the Beam attack can be in logic for breaking stuff if needed  and finally  it can be expect to use it in some combat situations.
 
 ### Bronze Mirror
 Bronze Mirror isn't needed for any logic, to tell if you can get to Ajisukitakahikone's room the in-game seconds count needs to be anywhere from 1 to 15.
