@@ -1,0 +1,16 @@
+Some of the more obscure or forgettable things that can be expected.
+
+## Bronze Mirror Location
+You can use Gale Fibula starting from the left of the platform the shop is on and jump to where the Bronze Mirror originally is.
+
+## Golden Rock
+Whip is fast enough with Gauntlet or Spaulder to do this, it is technically possible to do this with just a Whip and Grail but this won't be in logic.
+
+## Crushing Pillars
+Pillars that you Gale Fibula past in certain locations have walls at the end that will bounce you back into them and crush you, you can avoid this by jumping just before hitting the wall to delay the knockback.
+
+## Floor Switch in Earth Spear Room
+If you are entering from the main area of Immortal Battlefield its possible to hit the switch in the floor that opens the path in the top of the room with Chakrams. Easiest way is stand on the block, jump and throw one in the switch's direction, sadly you will lose the Chakram.
+
+## Pressure Plate below Fire Mantra Mural
+Normally you have to stand on the pressure plate by coming from the way through the 5 Soul Gate, but if you have opened the mural you can throw a Rolling Shuriken through the barrier that is blocking your way to get down there.

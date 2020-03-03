@@ -1,1 +1,0 @@
-Some of the more obscure or non-obvious things that can be expected.
