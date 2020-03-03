@@ -36,7 +36,7 @@ Sub-Weapons will only be in logic to be used if you can purchase the ammo for th
 ### Ankh Jewel Usage
 There is logic in place so that you can theoretically use an Ankh Jewel whenever, though there maybe some edge cases that can cause a softlock if this occurs please create an issue [here](https://github.com/Coookie93/LaMulana2Randomizer/issues).
 
-## Dais in Immortal Battlefield
+### Dais in Immortal Battlefield
 There is a dais at the bottom that opens the way to where the Dinosaur Figure usually is, its possible to hit this before flooding the area but this isn't in logic to prevent softlocks.
 
 ### Can I enter this field or go there?
