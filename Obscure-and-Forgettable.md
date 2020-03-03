@@ -1,6 +1,6 @@
 Some of the more obscure or forgettable things that can be expected.
 
-## Bronze Mirror Location
+### Bronze Mirror Location
 You can use Gale Fibula starting from the left of the platform the shop is on and jump to where the Bronze Mirror originally is.
 
 ### Golden Rock
