@@ -36,5 +36,8 @@ Sub-Weapons will only be in logic to be used if you can purchase the ammo for th
 ### Ankh Jewel Usage
 There is logic in place so that you can theoretically use an Ankh Jewel whenever, though there maybe some edge cases that can cause a softlock if this occurs please create an issue [here](https://github.com/Coookie93/LaMulana2Randomizer/issues).
 
+## Dais in Immortal Battlefield
+There is a dais at the bottom that opens the way to where the Dinosaur Figure usually is, its possible to hit this before flooding the area but this isn't in logic to prevent softlocks.
+
 ### Can I enter this field or go there?
 If you are playing with randomized Holy Grail and currently don't have the Holy Grail some transitions between fields or movement within a fields can be considered to be one-way without certain items, so be cautious in these occurrences, Annwfn to Immortal Battlefield via the drop, moving past the main entrance to area in Icefire Treetop, entering the Corridor of Blood, dropping down from the top part of Dark Star Lords Mausoleum. For these situations there is logic in place so that you are never expected to go there unless you can get back.
