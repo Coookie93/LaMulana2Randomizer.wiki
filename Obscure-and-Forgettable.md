@@ -17,3 +17,6 @@ Normally you have to stand on the pressure plate by coming from the way through 
 
 ### Hydlit's Shop
 Although it is not in logic it is possible to get to the switch that opens this with just Gale Fibula and a well timed jump just before the trapdoor.
+
+### Nemean Fur Chest
+Logic requires lamp for this but it is possible to just jump of the pillar to the chest as it is travelling back up.
