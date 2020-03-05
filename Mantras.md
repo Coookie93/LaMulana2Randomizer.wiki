@@ -1,13 +1,31 @@
 List of all mantra combos needed
 
-### Child Mantra Mural
-Mother and Wind
-
 ### Giants Dissonance 
 Sun
 
 ### Silver Shield Puzzle
 Earth
+
+### Valhalla Ladder
+Heaven
+
+### Ratatoskr Seal
+Moon
+
+### Sakit's Room
+Moon
+
+### Heimdall
+Night
+
+### Moon Mantra Mural
+Sun
+
+### White Pedestal
+Sun
+
+### Child Mantra Mural
+Mother and Wind
 
 ### Vidofnir's Room
 Sun and Moon
@@ -15,20 +33,8 @@ Sun and Moon
 ### Valhalla Chair
 Earth and Fire
 
-### Valhalla Ladder
-Heaven
-
 ### Unlock Eternal Prison Corridor Lock
 Sun, Moon and Sea
-
-### Heimdall
-Night
-
-### Buried Fortress Access
-Earth, Fire, Sea, Wind
-
-### Moon Mantra Mural
-Sun
 
 ### Liquor/Sacred Wine
 Moon, Mother and Child
@@ -36,8 +42,11 @@ Moon, Mother and Child
 ### Bergelmir
 Heaven, Earth and Moon
 
-### White Pedestal
-Sun
+### Garm
+Earth, Sun and Fire
+
+### Buried Fortress Access
+Earth, Fire, Sea and Wind
 
 ### Open Aten-Ra's Room
 Heaven -> Sun -> Earth -> Heaven -> Earth
@@ -46,16 +55,7 @@ Heaven -> Sun -> Earth -> Heaven -> Earth
 Heaven -> Sun -> Earth -> Heaven -> Fire
 
 ### Pyramid Pedastal
-Heaven, Sun, Moon, Fire, Sea
+Heaven, Sun, Moon, Fire and Sea
 
 ### Takamagahara to Heavens Labyrinth
 Heaven, Earth, Sea, Fire and Wind
-
-### Garm
-Earth, Sun and Fire
-
-### Ratatoskr Seal
-Moon
-
-### Sakit's Room
-Moon
