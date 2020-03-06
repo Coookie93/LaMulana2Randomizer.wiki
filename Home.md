@@ -1,7 +1,7 @@
 # La-Mulana 2 Randomizer
 
 ## Info
-I suggest reading [Randomizer Info](https://github.com/Coookie93/LaMulana2Randomizer/wiki/Randomizer-Info) before doing a run to find out some general information about the randomizer, if you think you are stuck/can't progress you can check here [Obscure and Forgettable](https://github.com/Coookie93/LaMulana2Randomizer/wiki/Obscure-Solutions) for some of the more obscure things that can be in logic.
+I suggest reading [Randomizer Info](https://github.com/Coookie93/LaMulana2Randomizer/wiki/Randomizer-Info) before doing a run to find out some general information about the randomizer, if you think you are stuck/can't progress you can check here [Obscure and Forgettable](https://github.com/Coookie93/LaMulana2Randomizer/wiki/Obscure-and-Forgettable) for some of the more obscure things that can be in logic.
 
 [Show me the money](https://github.com/Coookie93/LaMulana2Randomizer/wiki/Show-Me-the-Money) also exists for help to know where money pots exist.
 
