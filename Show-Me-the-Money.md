@@ -260,3 +260,110 @@ All the money pots and their values, also room guarder money drops.
 [[Images/V/D4A_10.png]]
 [[Images/V/D4B_10.png]]
 </details>
+
+### Dark Star Lord's Mausoleum
+<details><summary>B7 - 130g</summary> 
+[[Images/DSLM/B7_130.png]]
+</details>
+<details><summary>B3 - 80g</summary> 
+[[Images/DSLM/B3_80.png]]
+</details>
+<details><summary>C5 - 50g</summary> 
+[[Images/DSLM/C5_50.png]]
+</details>
+<details><summary>C2 - 30g</summary> 
+[[Images/DSLM/C2_30.png]]
+</details>
+<details><summary>B2 - 10g</summary> 
+[[Images/DSLM/B2_10.png]]
+</details>
+<details><summary>D5 - 10g</summary> 
+[[Images/DSLM/D5_10.png]]
+</details>
+<details><summary>D7 - 10g</summary> 
+[[Images/DSLM/D7_10.png]]
+</details>
+<details><summary>E4 - 10g</summary> 
+[[Images/DSLM/E4_10.png]]
+</details>
+
+### Ancient Chaos
+<details><summary>B6 - 130g</summary> 
+[[Images/AC/B6_130.png]]
+</details>
+<details><summary>C3 - 90g</summary> 
+[[Images/AC/C3_80.png]]
+[[Images/AC/C3_10.png]]
+</details>
+<details><summary>A5 - 30g</summary> 
+[[Images/AC/A5_30.png]]
+</details>
+<details><summary>C5 - 30g</summary> 
+[[Images/AC/C5_30.png]]
+</details>
+<details><summary>A4 - 10g</summary> 
+[[Images/AC/A4_10.png]]
+</details>
+<details><summary>D7 - 10g</summary> 
+[[Images/AC/D7_10.png]]
+</details>
+
+### Hall of Malice
+<details><summary>A4 - 100g</summary> 
+[[Images/HoM/A4_100.png]]
+</details>
+<details><summary>E2 - 100g</summary> 
+[[Images/HoM/E2_100.png]]
+</details>
+<details><summary>F5 - 50g</summary> 
+[[Images/HoM/F5_50.png]]
+</details>
+<details><summary>C3 - 30g</summary> 
+[[Images/HoM/C3_30.png]]
+</details>
+<details><summary>E5 - 30g</summary> 
+[[Images/HoM/E5_30.png]]
+</details>
+<details><summary>B3 - 10g</summary> 
+[[Images/HoM/B3_10.png]]
+</details>
+<details><summary>B4 - 10g</summary> 
+[[Images/HoM/B4_10.png]]
+</details>
+<details><summary>G4 - 10g</summary> 
+[[Images/HoM/G4_10.png]]
+</details>
+
+### Eternal Prison Doom
+<details><summary>C6 - 100g</summary> 
+[[Images/EPD/C6_100.png]]
+</details>
+<details><summary>D5 - 80g</summary> 
+[[Images/EPD/D5_80.png]]
+</details>
+<details><summary>A4 - 50g</summary> 
+[[Images/EPD/A4_50.png]]
+</details>
+<details><summary>D5 - 30g</summary> 
+[[Images/EPD/D5_30.png]]
+</details>
+
+### Eternal Prison Gloom
+<details><summary>F2 - 50g</summary> 
+[[Images/EPG/F2_50.png]]
+</details>
+<details><summary>B6 - 10g</summary> 
+[[Images/EPG/B6_10.png]]
+</details>
+<details><summary>D2 - 10g</summary> 
+[[Images/EPG/D2_10.png]]
+</details>
+<details><summary>D3 - 10g</summary> 
+[[Images/EPG/D3_10.png]]
+</details>
+<details><summary>D6 - 10g</summary> 
+[[Images/EPG/D6_10.png]]
+</details>
+<details><summary>E1 - 10g</summary> 
+[[Images/EPG/E1_10.png]]
+</details>
