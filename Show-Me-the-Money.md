@@ -136,3 +136,127 @@ All the money pots and their values, also room guarder money drops.
 <details><summary>F1 - 10g</summary> 
 [[Images/IT/F1_10.png]]
 </details>
+
+### Divine Fortress
+<details><summary>B4 - 30g</summary> 
+[[Images/DF/B4_30.png]]
+</details>
+<details><summary>B2 - 10g</summary> 
+[[Images/DF/B2_10.png]]
+</details>
+<details><summary>C2 - 10g</summary> 
+[[Images/DF/C2_10.png]]
+</details>
+<details><summary>D3 - 10g</summary> 
+[[Images/DF/D3_10.png]]
+</details>
+<details><summary>D4 - 10g</summary> 
+[[Images/DF/D4_10.png]]
+</details>
+
+### Shrine of the Frost Giants
+<details><summary>A4 - 100g</summary> 
+[[Images/SotFG/A4_100.png]]
+</details>
+<details><summary>C1 - 100g</summary> 
+[[Images/SotFG/C1_100.png]]
+</details>
+<details><summary>D6 - 30g</summary> 
+[[Images/SotFG/D6_30.png]]
+</details>
+<details><summary>E3 - 30g</summary> 
+[[Images/SotFG/E3_30.png]]
+</details>
+<details><summary>E5 - 30g</summary> 
+[[Images/SotFG/E5_30.png]]
+</details>
+<details><summary>C3 - 10g</summary> 
+[[Images/SotFG/C3_10.png]]
+</details>
+<details><summary>C5 - 10g</summary> 
+[[Images/SotFG/C5_10.png]]
+</details>
+<details><summary>C6 - 10g</summary> 
+[[Images/SotFG/C6_10.png]]
+</details>
+<details><summary>E4 - 10g</summary> 
+[[Images/SotFG/E4_10.png]]
+</details>
+
+### Gate of the Dead
+<details><summary>C1 - 30g</summary> 
+[[Images/GotD/C1_30.png]]
+</details>
+<details><summary>C7 - 30g</summary> 
+[[Images/GotD/C7_30.png]]
+</details>
+<details><summary>B3 - 10g</summary> 
+[[Images/GotD/B3_10.png]]
+</details>
+<details><summary>B5 - 10g</summary> 
+[[Images/GotD/B5_10.png]]
+</details>
+<details><summary>C4 - 10g</summary> 
+[[Images/GotD/C4_10.png]]
+</details>
+
+### Takamagahara Shrine
+<details><summary>B4 - 50g</summary> 
+[[Images/TS/B4_50.png]]
+</details>
+<details><summary>A1 - 30g</summary> 
+[[Images/TS/A1_30.png]]
+</details>
+<details><summary>C3 - 30g</summary> 
+[[Images/TS/C3_30.png]]
+</details>
+<details><summary>D3 - 30g</summary> 
+[[Images/TS/D3_30.png]]
+</details>
+<details><summary>D2 - 10g</summary> 
+[[Images/TS/D2_10.png]]
+</details>
+<details><summary>D4 - 10g</summary> 
+[[Images/TS/D4_10.png]]
+</details>
+<details><summary>D7 - 10g</summary> 
+[[Images/TS/D7_10.png]]
+</details>
+
+### Heaven's Labyrinth
+<details><summary>B1 - 30g</summary> 
+[[Images/HL/B1_30.png]]
+</details>
+<details><summary>B5 - 30g</summary> 
+[[Images/HL/B5_30.png]]
+</details>
+<details><summary>A3 - 10g</summary> 
+[[Images/HL/A3_10.png]]
+</details>
+<details><summary>C3 - 10g</summary> 
+[[Images/HL/C3_10.png]]
+</details>
+<details><summary>E3 - 10g</summary> 
+[[Images/HL/E3_10.png]]
+</details>
+<details><summary>E5 - 10g</summary> 
+[[Images/HL/E5_10.png]]
+</details>
+
+### Valhalla
+<details><summary>D1 - 80g</summary> 
+[[Images/V/D1_80.png]]
+</details>
+<details><summary>E2 - 80g</summary> 
+[[Images/V/E2_80.png]]
+</details>
+<details><summary>A4 - 30g</summary> 
+[[Images/V/A4_30.png]]
+</details>
+<details><summary>B3 - 10g</summary> 
+[[Images/V/B3_10.png]]
+</details>
+<details><summary>D4 - 20g</summary> 
+[[Images/V/D4A_10.png]]
+[[Images/V/D4B_10.png]]
+</details>
