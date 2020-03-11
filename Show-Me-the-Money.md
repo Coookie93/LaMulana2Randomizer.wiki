@@ -1,5 +1,25 @@
 All the money pots and their values, also room guarder money drops.
 
+## Fields
+- [Village of Departure](#Village-of-Departure)
+- [Gate of Guidance](#Gate-of-Guidance)
+- [Mausoleum of the Giants](#Mausoleum-of-the-Giants)
+- [Roots of Yggdrasil](#Roots-of-Yggdrasil)
+- [Annwfn](#Annwfn)
+- [Immortal Battlefield](#Immortal-Battlefield)
+- [Icefire Treetop](#Icefire-Treetop)
+- [Divine Fortress](#Divine-Fortress)
+- [Shrine of the Frost Giants](#Shrine-of-the-Frost-Giants)
+- [Gate of the Dead](#Gate-of-the-Dead)
+- [Takamagahara Shrine](#Takamagahara-Shrine)
+- [Heaven's Labyrinth](#Heavens-Labyrinth)
+- [Valhalla](#Valhalla)
+- [Dark Star Lord's Mausoleum](#Dark-Star-Lords-Mausoleum)
+- [Ancient Chaos](#Ancient-Chaos)
+- [Hall of Malice](#Hall-of-Malice)
+- [Eternal Prison Doom](#Eternal-Prison-Doom)
+- [Eternal Prison Gloom](#Eternal-Prison-Gloom)
+
 ### Village of Departure
 <details><summary>B3 - 10g</summary>
 [[Images/VoD/B3_10.png]]
@@ -223,7 +243,7 @@ All the money pots and their values, also room guarder money drops.
 [[Images/TS/D7_10.png]]
 </details>
 
-### Heaven's Labyrinth
+### Heavens Labyrinth
 <details><summary>B1 - 30g</summary> 
 [[Images/HL/B1_30.png]]
 </details>
@@ -261,7 +281,7 @@ All the money pots and their values, also room guarder money drops.
 [[Images/V/D4B_10.png]]
 </details>
 
-### Dark Star Lord's Mausoleum
+### Dark Star Lords Mausoleum
 <details><summary>B7 - 130g</summary> 
 [[Images/DSLM/B7_130.png]]
 </details>
