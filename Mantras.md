@@ -1,4 +1,4 @@
-List of all mantra combos needed
+List of all Mantra combinations needed
 
 ### Giants Dissonance 
 Sun
