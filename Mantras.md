@@ -33,6 +33,9 @@ Sun and Moon
 ### Valhalla Chair
 Earth and Fire
 
+### Open Spiral Hell Door
+Mother and Child
+
 ### Unlock Eternal Prison Corridor Lock
 Sun, Moon and Sea
 
