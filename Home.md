@@ -5,7 +5,7 @@ I suggest reading [Randomizer Info](https://github.com/Coookie93/LaMulana2Random
 
 Some other useful information
 - [Show me the money](https://github.com/Coookie93/LaMulana2Randomizer/wiki/Show-Me-the-Money) for where money pots exist.
-- [Matras](https://github.com/Coookie93/LaMulana2Randomizer/wiki/Mantras) for all Mantra combinations
+- [Mantras](https://github.com/Coookie93/LaMulana2Randomizer/wiki/Mantras) for all Mantra combinations
 
 
 ## Issues
