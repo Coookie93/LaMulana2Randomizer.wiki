@@ -28,7 +28,12 @@ If you get a later upgrade before finding an earlier version then the earlier ve
 If something requires entering lava just having the Claydoll Suit is enough to enter that lava, the suit is also a substitute for Anchor if anything requires it, the Beam attack can be in logic for breaking stuff if needed  and finally  it can be expect to use it in some combat situations.
 
 ### Bronze Mirror
-Bronze Mirror isn't needed for any logic, to tell if you can get to Ajisukitakahikone's room the in-game seconds count needs to be anywhere from 1 to 15.
+Bronze Mirror isn't needed for any logic, to tell where a gate goes you can use the in-game seconds counter. 
+- Ajisukitakahikone's room needs to be anywhere from 1 to 15 at a Hraesvelgr gate.
+- Takamagahara Shrine needs to be anywhere from 1 to 15 at an unmarked gate.
+- Village of Departure  needs to be anywhere from 16 to 30 at an unmarked gate.
+- Icefire Treetop  needs to be anywhere from 31 to 45 at an unmarked gate.
+- Divine Fortress  needs to be anywhere from 46 to 60(0) at an unmarked gate.
 
 ### Sub-Weapon Usage
 Sub-Weapons will only be in logic to be used if you can purchase the ammo for them.
