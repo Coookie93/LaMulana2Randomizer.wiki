@@ -21,7 +21,7 @@ Sacred Wine | | | | X | | | | X | X
 Aten-Ra's Room* | X | X | X 
 Judgement Room** | X | X | X | | | X 
 Buried Fortress | | X | | | X | X | X
-Takamagahara to Heaven's Lab | X | X | | | X | X | X
+Takamagahara to Heaven's Labyrinth | X | X | | | X | X | X
 Pyramid Pedestal | X | | X | X | X | X
 
 \* Individual order of Heaven -> Sun -> Earth -> Heaven -> Earth
