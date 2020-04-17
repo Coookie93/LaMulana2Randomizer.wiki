@@ -3,6 +3,9 @@ Some of the more obscure or forgettable things that can be expected.
 ### Bronze Mirror Location
 You can use Gale Fibula starting from the left of the platform the shop is on and jump to where the Bronze Mirror originally is.
 
+### Roots of Yggrasil Ankh Chest
+It is possible to break the wall here with the axe, this requires standing just to the right of the spikes below it then jumping and at the peak of the jump attack and move left.
+
 ### Golden Rock
 Whip is fast enough with Gauntlet or Spaulder to do this, it is technically possible to do this with just a Whip and Grail but this won't be in logic.
 
