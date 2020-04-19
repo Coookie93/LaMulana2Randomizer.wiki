@@ -7,7 +7,7 @@ You can use Gale Fibula starting from the left of the platform the shop is on an
 It is possible to break the wall here with the axe, this requires standing just to the right of the spikes below it then jumping and at the peak of the jump attack and move left.
 
 ### Golden Rock
-Whip is fast enough with Gauntlet or Spaulder to do this, it is technically possible to do this with just a Whip and Grail but this won't be in logic.
+Whip is fast enough with Gauntlet or Spaulder to do this, it is technically possible to do this with just a Whip and Grail but this won't be in logic. With Earth Spear and Ring its possible to stand right next to the pillar then jump and throw a spear to break the wall. Finally with Mjolnir if you hit the pillar 4 times then break the pillar with a Mjolnir hit from the area to the left it can break the pillar, once the pillar breaks you can go the screen to the left than back and break the wall.
 
 ### Crushing Pillars
 Pillars that you Gale Fibula past in certain locations have walls at the end that will bounce you back into them and crush you, you can avoid this by jumping just before hitting the wall to delay the knockback.
