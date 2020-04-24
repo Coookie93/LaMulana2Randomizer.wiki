@@ -3,7 +3,7 @@ Table of all Mantra combinations needed
 Puzzle | Heaven | Earth | Sun | Moon | Sea | Fire | Wind | Mother | Child | Night
 --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: 
 Valhalla Ladder | X
-Spin Heaven's Labyrinth | | X
+Spin Heaven's Labyrinth | X
 Silver Shield | | X 
 Giant's Dissonace | | | X
 Moon Mantra Mural | | | X
