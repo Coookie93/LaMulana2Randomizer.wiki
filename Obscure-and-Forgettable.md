@@ -15,6 +15,9 @@ Pillars that you Gale Fibula past in certain locations have walls at the end tha
 ### Floor Switch in Earth Spear Room
 If you are entering from the main area of Immortal Battlefield its possible to hit the switch in the floor that opens the path in the top of the room with Chakrams. Easiest way is stand on the block, jump and throw one in the switch's direction, sadly you will lose the Chakram.
 
+### Gale Fibula Switch
+It is possible to hit the switch for this puzzle with Bombs and Ring by throwing a bomb at it from below.
+
 ### Pressure Plate below Fire Mantra Mural
 Normally you have to stand on the pressure plate by coming from the way through the 5 Soul Gate, but if you have opened the mural you can throw a Rolling Shuriken through the barrier that is blocking your way to get down there.
 
