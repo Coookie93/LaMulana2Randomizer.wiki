@@ -19,7 +19,7 @@ If you are entering from the main area of Immortal Battlefield its possible to h
 It is possible to hit the switch for this puzzle with Bombs and Ring by throwing a bomb at it from below.
 
 ### Icefire Treetop Fire Side to Ice Side
-It is possible to use the Gale Fibula at the top of the Grapple Claw chest room to jump across the gap allowing access to the ice side with grapple, feather or coming from Immortal Battlefield. 
+It is possible to use the Gale Fibula at the top of the Grapple Claw chest room to jump across the gap allowing access to the ice side without grapple, feather or coming from Immortal Battlefield. 
 
 ### Pressure Plate below Fire Mantra Mural
 Normally you have to stand on the pressure plate by coming from the way through the 5 Soul Gate, but if you have opened the mural you can throw a Rolling Shuriken through the barrier that is blocking your way to get down there.
