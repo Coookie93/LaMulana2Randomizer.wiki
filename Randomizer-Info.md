@@ -19,7 +19,7 @@ In the base game Fobos would take a Crystal Skull from you and after some time g
 She will give her item whether you speak to her in Endless Corridor or in Annwfn after she moves there.
 
 ### Brokkr and Eitri
-To trigger the dialogue so the Ship folds up and the block is spawned in Gate of the Dead the tablet in Kujata's Ankh room needs to be scanned.
+To trigger the dialogue so Frey's Ship folds up and the block is spawned in Gate of the Dead you need to scan the tablet in Kujata's Ankh room..
 
 ### Whip/Shield Upgrades
 If you get a later upgrade before finding an earlier version then the earlier versions will not appear, this means a chest that would have contained it will be open, a mural will say you have obtained it already and shop will just say sold out.
