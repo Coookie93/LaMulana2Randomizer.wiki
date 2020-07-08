@@ -12,6 +12,9 @@ Whip is fast enough with Gauntlet or Spaulder to do this, it is technically poss
 ### Crushing Pillars
 Pillars that you Gale Fibula past in certain locations have walls at the end that will bounce you back into them and crush you, you can avoid this by jumping just before hitting the wall to delay the knockback.
 
+### Immortal Battlefield Entry
+If the main entrance to Immortal Battlefield is through the door on the right(the one that usually leads to the Cavern) its possible to grapple off the platform next to Hiro Roderick's shop to get access to the rest of the field.
+
 ### Floor Switch in Earth Spear Room
 If you are entering from the main area of Immortal Battlefield its possible to hit the switch in the floor that opens the path in the top of the room with Chakrams. Easiest way is stand on the block, jump and throw one in the switch's direction, sadly you will lose the Chakram.
 
