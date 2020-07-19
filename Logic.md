@@ -34,7 +34,7 @@ Logic for everything
 
 ## Gate of Illusion
 ### Locations
-* **Fobos' 1st Item **- Always available
+* **Fobos' 1st Item** - Always available
 * **Fobos' 2nd Item** - Has atleast 1 Crystal Skull
 ### Exits
 * **Left Gate** - Always available
@@ -86,7 +86,7 @@ Logic for everything
 * **Nidhogg**
   * Has a melee attack, and Flares
   * Has a melee attack, 1 Sacred Orb, and Shurikens/Claydoll Suit
-* Fafnir
+* **Fafnir**
   * Has Chain Whip/Flail Whip/Rapier/Axe/Katana
   * Has 1 Sacred Orb, and Leather Whip/Knife
 ### Exits
@@ -96,3 +96,12 @@ Logic for everything
 * **Top Right Gate** - Has Birth Sigil, and Grapple Claw/Feather
 * **Down Ladder** - Has Origin Sigil
 * **Soul Gate** - Has required amount of Guardians killed
+
+
+## Annwfn
+### Locations 
+* Map Chest - Always available
+* Glove Chest - Always available 
+* Crystal Skull Chest - Has Birth Sigil, and a horizontal attack
+* Rolling Shurikens - Has Gloves
+* Research - Always available
