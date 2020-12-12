@@ -36,16 +36,16 @@ Bronze Mirror isn't needed for any logic, to tell where a gate goes you can use 
 - Divine Fortress  needs to be anywhere from 46 to 60(0) at an unmarked gate.
 
 ### Research Paper Locations/Requirements
-1.Annwfn above Grail Tablet - always accessible
-2.IT left of the middle gate - always accessible
-3.IB Top left near Bifrost drop - always accessible
-4.IB Top right near Dad cutscene - always accessible
-5.IB Left near fake Ankh Jewel - always accessible
-6.IB Pit of Time - always accessible
-7.IB Tent 1 - always accessible
-8.IB Tent 2 - requires 7 Guardians
-9.IB Tent 3 - has started Ragnarok(killed Heimdall)
-10.DSLM near Feather Chest- always accessible
+- Annwfn above Grail Tablet - always accessible
+- Icefire Treetop left of the middle gate - always accessible
+- Immortal Battlefield top left near Bifrost drop - always accessible
+- Immortal Battlefield top right near Dad cutscene - always accessible
+- Immortal Battlefield Left near fake Ankh Jewel - always accessible
+- Immortal Battlefield Pit of Time - always accessible
+- Immortal Battlefield Tent 1 - always accessible
+- Immortal Battlefield Tent 2 - requires 7 Guardians
+- Immortal Battlefield Tent 3 - has started Ragnarok(killed Heimdall)
+- Dark Star Lord's Mausoleum near Feather Chest- always accessible
 
 ### Sub-Weapon Usage
 Sub-Weapons will only be in logic to be used if you can purchase the ammo for them.
