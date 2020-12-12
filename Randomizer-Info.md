@@ -37,7 +37,7 @@ Bronze Mirror isn't needed for any logic, to tell where a gate goes you can use 
 
 ### Research Paper Locations/Requirements
 - Annwfn above Grail Tablet - always accessible
-- Icefire Treetop left of the middle gate - always accessible
+- Icefire Treetop right of the middle gate - always accessible
 - Immortal Battlefield top left near Bifrost drop - always accessible
 - Immortal Battlefield top right near Dad cutscene - always accessible
 - Immortal Battlefield Left near fake Ankh Jewel - always accessible
