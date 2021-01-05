@@ -1,7 +1,7 @@
 Just some general things to know.
 
 ### Nebur
-If you talk to Nebur at the beginning of the game she has an item for you, currently she will disappear if you enter the ruins which causes the item to be miss-able, so at the moment please talk to her to avoid softlocks until a fix for her leaving is implemented.
+If you talk to Nebur at the beginning of the game she has an item for you.
 
 ### Hiner's Shop 
 This shop opens after Fobos opens the gate behind the child statue.
