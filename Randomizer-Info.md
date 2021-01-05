@@ -4,7 +4,7 @@ Just some general things to know.
 If you talk to Nebur at the beginning of the game she has an item for you.
 
 ### Hiner's Shop 
-This shop opens after Fobos opens the gate behind the child statue.
+This shop opens after Fobos opens the gate behind the child statue. The item in the 4th slot will appear after the item in slot 3 has been bought and 3 Guardians are killed.
 
 ### Mulbruk's Item
 Due to the nature of how receiving this item in the base game works this has been changed so that she gives you the item after you have defeated 4 Guardians.
