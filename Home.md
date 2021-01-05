@@ -5,8 +5,10 @@ I suggest reading [Randomizer Info](https://github.com/Coookie93/LaMulana2Random
 
 Some other useful information
 - [Show me the money](https://github.com/Coookie93/LaMulana2Randomizer/wiki/Show-Me-the-Money) for where money pots exist.
-- [Mantras](https://github.com/Coookie93/LaMulana2Randomizer/wiki/Mantras) for all Mantra combinations
+- [Mantras](https://github.com/Coookie93/LaMulana2Randomizer/wiki/Mantras) for all Mantra combinations.
 
+Auto Item Tracker can be found [here](https://github.com/Coookie93/LM2ItemTracker/releases).  
+Entrance Tracker can be found [here](https://authorblues.github.io/lamulana-entrance-tracker/lm2.html).
 
 ## Issues
 If you think there is an issue or a problem with the randomizer you can check the [issues page](https://github.com/Coookie93/LaMulana2Randomizer/issues) to see if your issue has been reported, if not please can create an issue thank you.
