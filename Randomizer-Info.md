@@ -4,7 +4,7 @@ Just some general things to know.
 If you talk to Nebur at the beginning of the game she has an item for you, currently she will disappear if you enter the ruins which causes the item to be miss-able, so at the moment please talk to her to avoid softlocks until a fix for her leaving is implemented.
 
 ### Hiner's Shop 
-This shop opens after Fobos opens the gate behind the child statue, also only the first two slots in this shop are randomized, currently the third and forth slots will always contain a map due to issues.
+This shop opens after Fobos opens the gate behind the child statue.
 
 ### Mulbruk's Item
 Due to the nature of how receiving this item in the base game works this has been changed so that she gives you the item after you have defeated 4 Guardians.
@@ -46,6 +46,7 @@ Bronze Mirror isn't needed for any logic, to tell where a gate goes you can use 
 - Immortal Battlefield Tent 2 - requires 7 Guardians
 - Immortal Battlefield Tent 3 - has started Ragnarok(killed Heimdall)
 - Dark Star Lord's Mausoleum near Feather Chest- always accessible
+Also if a mural has Research Papers and you have found some already the scan will just say it has already been collected.
 
 ### Sub-Weapon Usage
 Sub-Weapons will only be in logic to be used if you can purchase the ammo for them.
