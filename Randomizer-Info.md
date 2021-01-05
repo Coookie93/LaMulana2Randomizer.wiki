@@ -48,7 +48,7 @@ Bronze Mirror isn't needed for any logic, to tell where a gate goes you can use 
 - Dark Star Lord's Mausoleum near Feather Chest- always accessible
 
 ### Research Papers at Murals
-- If a mural has Research Papers and you have found some already the scan will just say it has already been collected.
+If a mural has Research Papers and you have found some already the scan will just say it has already been collected.
 
 ### Sub-Weapon Usage
 Sub-Weapons will only be in logic to be used if you can purchase the ammo for them.
