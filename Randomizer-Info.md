@@ -22,7 +22,9 @@ She will give her item whether you speak to her in Endless Corridor, she also st
 To trigger the dialogue so Frey's Ship folds up and the block is spawned in Gate of the Dead you need to scan the tablet in Kujata's Ankh room..
 
 ### Whip/Shield Upgrades
-If you get a later upgrade before finding an earlier version then the earlier versions will not appear, this means a chest that would have contained it will be open, a mural will say you have obtained it already and shop will just say sold out.
+Both Whips and Shields are progressive, means when you find one it will always be an upgrade to what you currently have.
+- Leather Whip -> Chain Whip -> Flail Whip
+- Buckler -> Silver Shield -> Angel SHield
 
 ### Claydoll Suit
 If something requires entering lava just having the Claydoll Suit is enough to enter that lava, the suit is also a substitute for Anchor if anything requires it, the Beam attack can be in logic for breaking stuff if needed  and finally  it can be expect to use it in some combat situations.
