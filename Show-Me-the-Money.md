@@ -1,4 +1,4 @@
-All the money pots and their values, also room guarder money drops.
+All the money pots and their values.
 
 ## Fields
 - [Village of Departure](#Village-of-Departure)
